@@ -1,0 +1,45 @@
+
+ENERGY CONSUMPTION OPTIMIZATION - INSIGHTS REPORT
+============================================================
+
+DATASET OVERVIEW:
+- Total samples: 17,521
+- Training samples: 14,016
+- Testing samples: 3,505
+- Features used: temperature, humidity, pressure, wind_speed, hour, day_of_week, month, is_weekend
+
+MODEL PERFORMANCE COMPARISON:
+============================================================
+
+Linear Regression:
+- Mean Absolute Error (MAE): 11.5580 kWh
+- Root Mean Squared Error (RMSE): 14.0553 kWh
+- R² Score: 0.1043
+
+Random Forest:
+- Mean Absolute Error (MAE): 2.7981 kWh
+- Root Mean Squared Error (RMSE): 4.1160 kWh
+- R² Score: 0.9232
+
+BEST PERFORMING MODEL: Random Forest
+- R² Score: 0.9232
+- This means the model explains 92.3% of the variance in energy consumption
+
+KEY INSIGHTS:
+============================================================
+1. Model Accuracy: The Random Forest model provides the best predictions with an R² score of 0.9232
+
+2. Prediction Error: On average, predictions deviate by 2.80 kWh from actual values
+
+3. Feature Importance: For Random Forest models, check the feature importance plot to understand which factors most influence energy consumption
+
+4. Optimization Opportunities: Use the trained model to predict energy consumption for different scenarios and identify optimization strategies
+
+RECOMMENDATIONS:
+============================================================
+1. Monitor the identified key features (temperature, time patterns, etc.) for energy optimization
+2. Use the model for predictive maintenance and energy planning
+3. Consider implementing the insights in building management systems
+4. Regularly retrain the model with new data for improved accuracy
+
+Generated on: 2025-09-02 22:00:17
